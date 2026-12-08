@@ -31,17 +31,11 @@ This project aims to:
 - Property location information.
 - Responsive website layout for desktop and mobile devices.
 
-## 🔐 Database & Security
+## 🔐 Database & Enquiry Handling
 
-The project includes backend functionality for handling viewing enquiries.
-
-Security measures implemented include:
-- Row Level Security (RLS).
-- Server-side form validation.
-- Honeypot protection.
-- Duplicate submission prevention.
-- Rate limiting.
-- Non-identifying submission responses.
+The website includes a viewing enquiry form to help prospective tenants submit requests and communicate their accommodation requirements.
+The project uses Lovable Cloud / Supabase services for backend functionality.
+Backend configuration and security controls are documented according to the features verified in the implementation.
 
 ## 🌐 Live Website
 
