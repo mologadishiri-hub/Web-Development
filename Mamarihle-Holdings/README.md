@@ -12,7 +12,7 @@ Managing rental enquiries and advertising vacant rooms can be challenging withou
 
 This project aims to:
 - Improve the visibility of available rental accommodation.
-- Provide prospective tenants with property information.
+- Provide prospective tenants with property information. 
 - Make viewing enquiries easier to submit.
 - Support communication between the business and prospective tenants.
 
