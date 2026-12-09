@@ -18,9 +18,9 @@ This project aims to:
 
 ## 🛠️ Tools & Platforms
 
-- 🪄 Lovable – Website development.
-- 🐙 GitHub – Source code repository and version control.
-- 🗄️ Lovable Cloud / Supabase – Database and backend services.
+- 🪄 **Lovable** – AI-assisted website development.
+- 🐙 **GitHub** – Source code repository and version control.
+- 🗄️ **Lovable Cloud / Supabase** – Backend and database services.
 
 ## ⚙️ Website Features
 
@@ -34,8 +34,31 @@ This project aims to:
 ## 🔐 Database & Enquiry Handling
 
 The website includes a viewing enquiry form to help prospective tenants submit requests and communicate their accommodation requirements.
+
 The project uses Lovable Cloud / Supabase services for backend functionality.
-Backend configuration and security controls are documented according to the features verified in the implementation.
+
+## 🖼️ Project Screenshots
+
+### Homepage
+![Homepage](Screenshots/01-Homepage.png)
+
+### About Us
+![About Us](Screenshots/02-About-Us.png)
+
+### Our Properties
+![Our Properties](Screenshots/03-Our-Properties.png)
+
+### Available Rooms
+![Available Rooms](Screenshots/04-Available-Rooms.png)
+
+### Book a Viewing
+![Book a Viewing](Screenshots/05-Book-a-Viewing.png)
+
+### Mobile View
+![Mobile View](Screenshots/06-Mobile-View.png)
+
+### Contact Us
+![Contact Us](Screenshots/07-Contact-Us.png)
 
 ## 🌐 Live Website
 
@@ -46,11 +69,17 @@ Backend configuration and security controls are documented according to the feat
 Through this project, I gained practical experience in:
 
 - Building a business website using an AI-assisted development platform.
+- Translating business requirements into website features.
 - Connecting website functionality to backend services.
-- Working with database security and access controls.
-- Implementing enquiry form validation and spam protection.
-- Managing projects through GitHub.
-- Testing website functionality and security.
+- Working with GitHub repositories and version control.
+- Organising project files and documentation.
+- Testing website functionality across desktop and mobile layouts.
+
+## 📁 Project Repository
+
+The website source code is maintained in the separate project repository:
+
+[View Mamarihle Holdings Source Code](https://github.com/mologadishiri-hub/Mamarihle-Holdings-Property-Rentals)
 
 ---
 
